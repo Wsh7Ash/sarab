@@ -1,0 +1,69 @@
+openapi: "3.1.0"
+info:
+  title: "Sarab API"
+  version: "0.1.0"
+  description: "Passive multi-sensor aerial-object detection research for civilian-site awareness."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/sensors:
+    get:
+      summary: "Mock adapter for GET /v1/sensors"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/observations/simulated:
+    post:
+      summary: "Mock adapter for POST /v1/observations/simulated"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/scenarios/{name}/start:
+    post:
+      summary: "Mock adapter for POST /v1/scenarios/{name}/start"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/tracks:
+    get:
+      summary: "Mock adapter for GET /v1/tracks"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/alerts/{id}/acknowledge:
+    post:
+      summary: "Mock adapter for POST /v1/alerts/{id}/acknowledge"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/model-cards:
+    get:
+      summary: "Mock adapter for GET /v1/model-cards"
+      responses:
+        200:
+          description: "Synthetic mock response"

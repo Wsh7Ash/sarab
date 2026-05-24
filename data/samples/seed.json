@@ -1,0 +1,49 @@
+{
+  "facility": "Fictional Research Park",
+  "sensors": [
+    {
+      "id": "rf-1",
+      "type": "rf",
+      "synthetic": true
+    },
+    {
+      "id": "ac-1",
+      "type": "acoustic",
+      "synthetic": true
+    },
+    {
+      "id": "op-1",
+      "type": "optical",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "sensor": "rf-1",
+      "modality": "rf",
+      "label": "rotorcraft_feature",
+      "confidence": 0.74,
+      "synthetic": true
+    },
+    {
+      "sensor": "ac-1",
+      "modality": "acoustic",
+      "label": "bird",
+      "confidence": 0.62,
+      "synthetic": true
+    },
+    {
+      "sensor": "op-1",
+      "modality": "optical",
+      "label": "aerial_object",
+      "confidence": 0.68,
+      "synthetic": true
+    }
+  ],
+  "authorized_assets": [
+    {
+      "remote_id": "AUTH-DRONE-001",
+      "purpose": "inspection"
+    }
+  ]
+}
